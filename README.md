@@ -1,4 +1,4 @@
-# 💻 Portfólio | Kevin Sobral
+# 💻 Portfólio | Kevin
 
 Bem-vindo ao repositório do meu portfólio pessoal!
 
@@ -28,31 +28,10 @@ O site possui uma interface moderna, responsiva e intuitiva, com foco na organiz
 - Download do currículo em PDF.
 - Layout responsivo.
 
-## 📂 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [GameStore](https://github.com/KevinDEV-gs/GameSTORE) | Sistema de loja de jogos digitais via terminal, com cadastro, compras, vendas e gerenciamento de biblioteca. | Python |
-| [CarSTOP](https://github.com/KevinDEV-gs/CarSTOP) | Sistema de gerenciamento de estacionamento, com controle de entradas, saídas e histórico de veículos. | Python |
-| [Portfólio](https://github.com/KevinDEV-gs/portfolio.io) | Site pessoal para apresentação de projetos, habilidades e trajetória profissional. | HTML, CSS e JavaScript |
-
-## 🎓 Formação
-
-- **Ciência da Computação** | Estácio (2024–2028)
-- **Assistente de Desenvolvimento de Aplicativos Computacionais** | SENAC (2026–2027)
-- Marketing Digital | Google Ateliê
-- Algoritmos e Lógica de Programação | Autodidata
-
-## 📬 Contato
-
-- **GitHub:** [KevinDEV-gs](https://github.com/KevinDEV-gs)
-- **LinkedIn:** [Kevin Giglio Sobral](https://www.linkedin.com/in/kevin-giglio-sobral/)
-- **E-mail:** kevingigliosobral@email.com
-
 ---
 
 <p align="center">
-  Desenvolvido por <strong>Kevin Sobral</strong> 💜
+  Desenvolvido por <strong>Kevin</strong> 💜
   <br>
   Código • Ideias • Resultados
 </p>
