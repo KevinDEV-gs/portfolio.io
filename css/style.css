@@ -1,3 +1,4 @@
+/* FONTE E CONFIGURAÇÕES GERAIS — importa a fonte e define as cores, margens e estilos padrão do site. */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -43,6 +44,7 @@ a {
     margin: auto;
 }
 
+/* CABEÇALHO E NAVEGAÇÃO — organiza o topo fixo, a logo, os links do menu e o botão de tema. */
 .header {
     position: sticky;
     top: 0;
@@ -124,6 +126,7 @@ a {
     font-size: 17px;
 }
 
+/* SEÇÃO INICIAL (HERO) — controla a apresentação principal, títulos, textos e botões de destaque. */
 .hero {
     min-height: 600px;
     display: flex;
@@ -210,6 +213,7 @@ a {
     background: rgba(10, 15, 31, .45);
 }
 
+/* ILUSTRAÇÃO DO HERO — monta o desenho decorativo do notebook e seus elementos flutuantes. */
 .hero-art {
     height: 460px;
     position: relative;
@@ -286,6 +290,7 @@ a {
     border-color: #258cff;
 }
 
+/* ESTRUTURA DAS SEÇÕES — define espaçamentos e estilos compartilhados entre Sobre, Projetos, Habilidades e Contato. */
 .section {
     padding: 95px 0;
 }
@@ -334,6 +339,7 @@ a {
     margin-top: 14px;
 }
 
+/* TÍTULOS E CABEÇALHOS DE SEÇÃO — alinha títulos, descrições e links de cada área. */
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -351,6 +357,7 @@ a {
     font-size: 13px;
 }
 
+/* PROJETOS — organiza os cards, imagens ilustrativas, descrições e etiquetas dos projetos. */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -499,6 +506,7 @@ a {
     color: #e6ca61;
 }
 
+/* HABILIDADES — define o fundo e a grade dos cartões de tecnologias/conhecimentos. */
 .skills {
     background:
         radial-gradient(circle at 80% 50%, rgba(90, 45, 255, .12), transparent 35%),
@@ -534,6 +542,7 @@ a {
     margin-top: 4px;
 }
 
+/* CONTATO E RODAPÉ — estiliza o bloco final de contato, links sociais e informações inferiores. */
 .contact-box {
     text-align: center;
     padding: 75px 20px;
@@ -599,7 +608,8 @@ a {
     font-size: 11px;
 }
 
-.light {
+/* VARIÁVEIS DO TEMA CLARO — substitui as cores padrão quando o JavaScript ativa a classe .light. */
+.light { /* Ativada pelo JavaScript para aplicar o tema claro ao site. */
     --bg: #f5f7ff;
     --bg-soft: #fff;
     --card: #fff;
@@ -623,6 +633,7 @@ a {
     background: rgba(235, 239, 250, .7);
 }
 
+/* RESPONSIVIDADE GERAL — adapta menu, colunas, projetos e rodapé para telas menores. */
 @media (max-width: 850px) {
     .menu {
         gap: 15px;
@@ -717,6 +728,7 @@ a {
 }
 
 
+/* IDENTIDADE VISUAL DA PLACE HOLDER — ajusta a logo, o nome da empresa e suas versões no rodapé. */
 /* Identidade visual da empresa Place Holder */
 .logo {
     gap: 12px;
@@ -809,6 +821,7 @@ a {
 
 
 
+/* INFORMAÇÕES DO HERO — posiciona os botões e a primeira estrutura dos balões de contato. */
 /*// BALOES DE CONTATO - mantém o layout original do hero */
 .hero {
     padding: 48px 0 78px;
@@ -966,6 +979,7 @@ a {
 }
 
 
+/* CARTÕES DE CONTATO — regras visuais finais dos cartões; estas declarações sobrescrevem ajustes anteriores quando repetidas. */
 /*// CARTOES DE CONTATO - visual conforme referencia */
 .hero-info {
     width: 100%;
@@ -1080,6 +1094,7 @@ a {
 }
 
 
+/* FORMAÇÃO ACADÊMICA — cria a linha do tempo, seus marcadores e os textos de cada etapa. */
 /*// FORMACAO ACADEMICA - linha do tempo */
 .education {
     position: relative;
@@ -1197,6 +1212,7 @@ a {
 }
 
 
+/* ANIMAÇÃO AO ROLAR — controla a entrada gradual dos elementos e respeita a preferência por movimento reduzido. */
 /*// ANIMACAO DE ENTRADA AO ROLAR A PAGINA */
 [data-reveal] {
     opacity: 0;
@@ -1250,6 +1266,7 @@ html.js-reveal-ready [data-reveal].is-visible {
     }
 }
 
+/* AJUSTES DO TEMA CLARO — corrige fundos, textos, bordas e contrastes dos componentes no modo claro. */
 /*// AJUSTES DE CONTRASTE DO TEMA CLARO */
 .light body {
     background:
@@ -1424,6 +1441,7 @@ html.js-reveal-ready [data-reveal].is-visible {
 }
 
 
+/* PRÉVIAS ILUSTRADAS DOS PROJETOS — desenha interfaces fictícias para representar GameStore, CarSTOP e o portfólio. */
 /* Ilustrações específicas dos projetos — representam a função real de cada sistema */
 .project-image.gamestore-visual {
     background: radial-gradient(circle at 20% 10%, #20265d, #090e21 70%);
@@ -1809,6 +1827,7 @@ html.js-reveal-ready [data-reveal].is-visible {
     }
 }
 
+/* ILUSTRAÇÕES UNIFICADAS — define a aparência alternativa/mais recente das miniaturas dos projetos. */
 /* Ilustrações abstratas unificadas à identidade azul/roxa do portfólio */
 .project-image.gamestore-visual,
 .project-image.carstop-visual,
