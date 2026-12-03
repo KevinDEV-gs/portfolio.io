@@ -1,4 +1,5 @@
 # 💻 Portfólio | Kevin
+https://kevindev-gs.github.io/portfolio.io/
 
 Bem-vindo ao repositório do meu portfólio pessoal!
 
@@ -31,7 +32,7 @@ O site possui uma interface moderna, responsiva e intuitiva, com foco na organiz
 ---
 
 <p align="center">
-  Desenvolvido por <strong>Kevin</strong> 💜
+  Desenvolvido por <strong>Kevin</strong>
   <br>
   Código • Ideias • Resultados
 </p>
